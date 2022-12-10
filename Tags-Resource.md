@@ -1,0 +1,2 @@
+#### Tags Resource (monday.tags)
+- `fetch_tags(tag_ids=None)` - Fetch all tags associated with an account. Optionally takes a list containing tag ids (if you know them). Returns IDs, names, and colors.
